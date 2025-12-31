@@ -10,7 +10,12 @@ fasthash = Extension(
     extra_link_args=[],
 )
 
+lemmatize = Extension(
+    name="lemmatize",
+    sources=["lemmatize.pyx"],
+)
+
 setup(
-    name='Fast hashing',
-    ext_modules=cythonize('lemmatize.pyx') + [fasthash],
+    name='efselab',
+    ext_modules=cythonize([lemmatize, fasthash]),
 )
