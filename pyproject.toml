@@ -6,4 +6,10 @@ requires = [
 ]
 build-backend = "setuptools.build_meta"
 
+[dependency-groups]
+dev = [
+    "cython>=3.2.3",
+    "setuptools>=80.9.0",
+]
+
 
