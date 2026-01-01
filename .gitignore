@@ -29,3 +29,11 @@ udt-en.bin
 udt_suc_sv
 udt_suc_sv.c
 udt_suc_sv.so
+
+
+# Added by cargo
+
+/target
+*.so
+*.egg-info/
+*.tar.gz
